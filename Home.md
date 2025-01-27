@@ -5,5 +5,6 @@ Welcome to the WLED-Controller-PCB wiki!
 
 The complete PCB and the naked PCB on the case base!
 
-![WLED-WORKING (Groß)](https://github.com/user-attachments/assets/a5f4c175-ca35-48e0-be1f-f37da7269031)
+
+![WLED-WORKING (Groß)](https://github.com/user-attachments/assets/5d1a8992-303c-4444-95c6-35fce5f2138d)
 
